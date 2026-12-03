@@ -1,4 +1,4 @@
-# 🏋️ Hyrox Cheer
+# Hyrox Cheer
 
 A tiny animated cheer-on card for a friend racing Hyrox. 
 
