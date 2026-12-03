@@ -9,7 +9,7 @@ import sys
 import tkinter as tk
 
 # Pass a name on the command line, or edit the default here.
-NAME = sys.argv[1] if len(sys.argv) > 1 else "CHAMP"
+NAME = sys.argv[1] if len(sys.argv) > 1 else "IMAAD"
 
 W = H = 360      # drawing space
 K = 1.5          # window zoom
@@ -168,3 +168,4 @@ def tick():
 
 tick()
 root.mainloop()
+
