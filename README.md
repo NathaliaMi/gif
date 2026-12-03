@@ -1,8 +1,6 @@
 # 🏋️ Hyrox Cheer
 
-A tiny animated cheer-on card for a friend racing Hyrox. A cartoon cheerleader
-with pom-poms jumps and waves while a runner in a yellow HYROX tee pumps along
-the track, with hearts flying his way and a big **GO GO GO!** banner.
+A tiny animated cheer-on card for a friend racing Hyrox. 
 
 Built with pure Python and `tkinter` - **no installs, no dependencies.**
 
